@@ -1,0 +1,1 @@
+# hypermc-afk-bot
